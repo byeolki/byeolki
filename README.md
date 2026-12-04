@@ -6,7 +6,7 @@ I'm a student at Sunrin Internet High School in Seoul. I build small, self-conta
 
 ### Projects
 
-- [Puck](https://github.com/desFernan/puck-mac): a macOS desktop pet that is also an AI agent, with [Linux](https://github.com/desFernan/puck-linux) and [Windows](https://github.com/desFernan/puck-windows) ports
+- [Puck](https://github.com/Speaki-e/puck): a macOS desktop pet that is also an AI agent, with [Linux](https://github.com/desFernan/puck-linux) and [Windows](https://github.com/desFernan/puck-windows) ports
 - [wisp](https://github.com/desFernan/wisp): a GPU UI toolkit in Rust for transparent, click-through, always-on-top windows
 - [LiveScope](https://github.com/byeolki/livescope): an iPhone app that shows, on-device, which features a vision model uses
 - [AIMO Interpretability Challenge](https://github.com/byeolki/aimo-interp): NeurIPS 2026 entry, Small Models track
