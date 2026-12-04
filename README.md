@@ -4,13 +4,9 @@ I'm a student at Sunrin Internet High School in Seoul. I build small, self-conta
 
 [Portfolio](https://byeolki.me) · [Hugging Face](https://huggingface.co/onelastkissforme) · [LinkedIn](https://www.linkedin.com/in/byeolki) · byeolki7007@gmail.com
 
-### Apps
+### Projects
 
 - [LiveScope](https://github.com/byeolki/livescope): an iPhone app that shows, on-device, which features a vision model uses
-- [mieru](https://github.com/byeolki/mieru): a model repository that renders an uploaded neural network as a graph (school project)
-
-### Research
-
 - [AIMO Interpretability Challenge](https://github.com/byeolki/aimo-interp): NeurIPS 2026 entry, Small Models track
 - Korean speech synthesis: [VoxKor-VITS](https://github.com/byeolki/VoxKor-VITS), [FastSpeech2-Baseline](https://github.com/byeolki/FastSpeech2-Baseline), [BiMamba-TTS](https://github.com/byeolki/BiMamba-TTS), [UniMamba-TTS](https://github.com/byeolki/UniMamba-TTS)
 - Korean language models: [Llama-KoEmpathy](https://github.com/byeolki/Llama-KoEmpathy), [dadeum-gec](https://huggingface.co/onelastkissforme/dadeum-gec-base)
