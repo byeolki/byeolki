@@ -1,6 +1,6 @@
-## Hi, I'm Haeyoung Park (Byeolki)
+## Haeyoung Park
 
-I'm a second-year student at Sunrin Internet High School in Seoul. I build small, self-contained apps and study how neural networks work on the inside.
+Second-year student at Sunrin Internet High School in Seoul. I build small, self-contained apps and study how neural networks work on the inside.
 
 [Portfolio](https://byeolki.me) · [Hugging Face](https://huggingface.co/onelastkissforme) · [LinkedIn](https://www.linkedin.com/in/byeolki) · [OpenReview](https://openreview.net/profile?id=~Haeyoung_Park1) · byeolki7007@gmail.com
 
