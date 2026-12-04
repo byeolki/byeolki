@@ -1,4 +1,4 @@
-I'm Haeyoung Park, a second-year student at Sunrin Internet High School in Seoul. I learn mostly by running experiments: I check what actually happens inside neural networks, write up what I find, and turn the useful parts into small apps.
+I'm Haeyoung Park, a second-year student at Sunrin Internet High School in Seoul. I study AI, and I build apps too.
 
 [Portfolio](https://byeolki.me) · [Hugging Face](https://huggingface.co/onelastkissforme) · [LinkedIn](https://www.linkedin.com/in/byeolki) · [OpenReview](https://openreview.net/profile?id=~Haeyoung_Park1) · byeolki7007@gmail.com
 
