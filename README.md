@@ -6,10 +6,8 @@ I'm a student at Sunrin Internet High School in Seoul. I build small, self-conta
 
 ### Apps
 
-- [Podo](https://github.com/byeolki/podo): a self-hosted music streaming server in one container
-- [Muscat](https://github.com/byeolki/muscat): the native iOS and macOS client for Podo
-- [Kurarin](https://github.com/byeolki/kurarin): a real-time voice changer for macOS with a virtual microphone
 - [LiveScope](https://github.com/byeolki/livescope): an iPhone app that shows, on-device, which features a vision model uses
+- [mieru](https://github.com/byeolki/mieru): a model repository that renders an uploaded neural network as a graph (school project)
 
 ### Research
 
